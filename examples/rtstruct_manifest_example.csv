@@ -1,0 +1,3 @@
+patient_id,time_index,t1,t1ce,t1ce_dicom_dir,t1ce_rtstruct,t1_dicom_dir,t1_rtstruct
+P001,0,images/P001/P001_0_t1.nii.gz,images/P001/P001_0_t1ce.nii.gz,dicom/P001_0/T1CE,dicom/P001_0/RTSTRUCT_T1CE,dicom/P001_0/T1,
+P001,1,images/P001/P001_1_t1.nii.gz,images/P001/P001_1_t1ce.nii.gz,dicom/P001_1/T1CE,,dicom/P001_1/T1,dicom/P001_1/RTSTRUCT_T1

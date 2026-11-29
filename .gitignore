@@ -1,0 +1,28 @@
+# Never commit imaging data, derived masks, tables or trained models.
+*.nii
+*.nii.gz
+*.nrrd
+*.mha
+*.dcm
+*.npz
+*.joblib
+*.pkl
+*.mat
+*.csv
+!examples/*.csv
+*.xlsx
+data/
+outputs/
+work/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/

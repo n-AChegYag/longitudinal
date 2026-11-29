@@ -1,0 +1,5 @@
+patient_id,time_index,study_id,exam_date,t1,t1ce,label,prediction,probability
+P001,0,P001_0,2021-01-04,images/P001/P001_0_t1.nii.gz,images/P001/P001_0_t1ce.nii.gz,labels/P001/P001_0_label.nii.gz,segmentation/P001_0/P001_0_brain_metastasis_prediction.nii.gz,segmentation/P001_0/P001_0_mean_probability.nii.gz
+P001,1,P001_1,2021-04-12,images/P001/P001_1_t1.nii.gz,images/P001/P001_1_t1ce.nii.gz,labels/P001/P001_1_label.nii.gz,segmentation/P001_1/P001_1_brain_metastasis_prediction.nii.gz,segmentation/P001_1/P001_1_mean_probability.nii.gz
+P002,0,P002_0,2021-02-15,images/P002/P002_0_t1.nii.gz,images/P002/P002_0_t1ce.nii.gz,labels/P002/P002_0_label.nii.gz,segmentation/P002_0/P002_0_brain_metastasis_prediction.nii.gz,segmentation/P002_0/P002_0_mean_probability.nii.gz
+P002,1,P002_1,2021-05-24,images/P002/P002_1_t1.nii.gz,images/P002/P002_1_t1ce.nii.gz,labels/P002/P002_1_label.nii.gz,segmentation/P002_1/P002_1_brain_metastasis_prediction.nii.gz,segmentation/P002_1/P002_1_mean_probability.nii.gz

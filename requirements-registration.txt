@@ -1,0 +1,6 @@
+# Registration environment (register_to_baseline, warp_predictions_to_baseline).
+# The paper used Python 3.8 with these versions.
+antspyx==0.3.4
+numpy==1.23.4
+scipy==1.9.3
+tqdm==4.64.1
